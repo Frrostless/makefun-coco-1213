@@ -1,15 +1,17 @@
-# v4 revised
+# v5 revised
 import os
 
-ENTRY = """Coco Mademoiselle, the careful home recipe: public-note architecture (Sicilian orange, bergamot; May rose, jasmine, lychee; patchouli, vetiver, vanilla, white musk), proportioned for faithfulness and skin sense. Original inspired-by blend.
+ENTRY = """Coco Mademoiselle by the calendar: a staged home recipe from the public notes (Sicilian orange and bergamot; May rose, jasmine, lychee; patchouli, vetiver, vanilla, white musk). Original inspired-by formula — staging is what separates it from a one-day mix.
 
-Buy: bergamot FCF oil (non-phototoxic grade — this is the one label to check twice), sweet orange oil, rose absolute, jasmine absolute, lychee fragrance oil, light patchouli oil, vetiver oil, vanilla absolute, white musk (ambrettolide reads cleanest), DPG, perfumer's alcohol, 30 ml amber bottle, 0.01 g scale. Perfumery suppliers or Amazon.
+Materials: bergamot FCF oil, sweet orange oil, rose absolute, jasmine absolute, lychee fragrance oil, light patchouli oil, vetiver oil, vanilla absolute, white musk oil, DPG, perfumer's alcohol, 30 ml amber bottle, 0.01 g scale, pipettes (perfumery shops / Amazon).
 
-Concentrate (10 g): bergamot FCF 1.6 g (16%), sweet orange 1.1 g (11%), rose 1.1 g (11%), jasmine 0.7 g (7%), lychee 0.6 g (6%), patchouli 1.3 g (13% — more turns it muddy), vetiver 0.5 g (5%), vanilla 0.8 g (8%), white musk 1.4 g (14%, the clean skin finish), DPG 0.9 g (9%).
+Day 0, base: 1.4 g patchouli, 0.6 g vetiver, 0.9 g vanilla, 1.2 g white musk, 0.4 g DPG. Seal for 5 days; raw patchouli is all cellar until it marries the musk.
+Day 5, heart: add 1.0 g rose, 0.8 g jasmine, 0.7 g lychee. The lychee is the secret handshake — it makes the rose smell young instead of soapy. Rest 3 days.
+Day 8, top: add 1.8 g bergamot FCF and 1.2 g sweet orange. Citrus added on day 0 would be flat by bottling; added now it sparkles.
+Day 10, dilution: 5.4 g concentrate + 24.6 g perfumer's alcohol = 30 ml at 18%.
+Days 10-24, maceration: dark cupboard, shake every few days; chill and coffee-filter on day 24 if hazy. Concentrate totals 10 g.
 
-Method: base oils plus DPG first, rest 24 h; heart next; citrus last; dilute 5.4 g into 24.6 g alcohol for 18% in 30 ml. Macerate 3 weeks dark, shake twice weekly, cold-filter if needed.
-
-Safety plainly: flammable, keep from flame; patch-test 24 h; not on broken skin; citrus oils and strong sun do not mix — FCF grade plus applying under clothing keeps you safe; if patchouli reads too earthy on your skin, cut it to 1.0 g and give the 0.3 g to white musk. Store cool, dark, upright, use within 18 months. Two sprays, pulse points, no rubbing: sparkling citrus for an hour, rose-lychee heart, then the musky patchouli drydown people recognize across a room."""
+Wear 2-3 sprays on pulse points, 6-9 hours. Store upright, cool, dark, away from flame. Patch-test 24 hours, avoid broken skin, FCF bergamot only for sun safety. Same cost as a rushed mix, a tier closer to the counter."""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
