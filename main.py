@@ -1,17 +1,17 @@
-# v2 revised
+# v3 revised
 import os
 
-ENTRY = """Coco Mademoiselle at home, beginner drops version (10 ml). Built only from the public notes: Sicilian orange, bergamot, May rose, jasmine, lychee, patchouli, vetiver, vanilla, white musk. An original inspired-by blend a first-timer can mix with kitchen equipment.
+ENTRY = """Coco Mademoiselle 家用复刻配方（原创致敬版，仅依据公开香调：西西里橙与佛手柑前调，五月玫瑰、茉莉、荔枝中调，广藿香、香根草、香草、白麝香后调；非商业配方复制）。
 
-Buy small bottles: bergamot essential oil (look for "FCF" on the label), sweet orange oil, rose fragrance oil, jasmine fragrance oil, lychee fragrance oil, patchouli oil, vetiver oil, vanilla fragrance oil, white musk oil, perfumer's alcohol or 190-proof Everclear, a 10 ml glass spray bottle and pipettes. Amazon and craft stores carry all of it.
+材料（香精原料店/电商）：佛手柑精油FCF型（去呋喃香豆素，不易光敏）、甜橙精油、玫瑰净油或玫瑰香基、茉莉净油或茉莉香精油、荔枝香精油、广藿香精油（浅色）、香根草精油、香草净油或香兰素、白麝香油、二丙二醇DPG、香水酒精（或95度食用酒精）、30ml棕色喷瓶、0.01g电子秤、滴管。
 
-Drops (20 drops ≈ 1 ml): white musk 24, patchouli 26, vanilla 18, vetiver 10, rose 20, jasmine 16, lychee 14, bergamot FCF 34, sweet orange 22. That is about 9.2 ml of oils — too strong neat, so use half the drops (about 4.6 ml) and fill the 10 ml bottle with alcohol: roughly 15% eau de parfum once settled, bright but wearable.
+香精原液配比（共10g）：佛手柑FCF 1.8g（18%）、甜橙1.2g（12%）、玫瑰1.0g（10%）、茉莉0.8g（8%）、荔枝油0.7g（7%）、广藿香1.4g（14%）、香根草0.6g（6%）、香草0.9g（9%）、白麝香1.2g（12%）、DPG 0.4g（4%）。
 
-Order: musk, patchouli, vanilla, vetiver first; swirl and wait a day. Then rose, jasmine, lychee. Citrus absolutely last, alcohol poured slowly down the glass.
+调配顺序：①先基调——广藿香、香根草、香草、白麝香、DPG，静置24小时让土气沉降；②再中调——玫瑰、茉莉、荔枝；③最后前调——佛手柑与甜橙，保住柑橘的闪亮感；④稀释：原液5.4g + 香水酒精24.6g = 30g，浓度18%淡香精。
 
-Macerate 2 weeks in a dark cupboard, shake daily the first week. Day one smells like orange cleaner; day fourteen smells like a department-store counter — patience is the main ingredient.
+熟化：避光室温2-3周，每隔几天轻摇；第二周柑橘会与玫瑰融合变圆。冷藏24小时，浑浊则咖啡滤纸过滤。
 
-Two sprays on wrists and neck; store away from sun and heat, keep from flame. Patch-test 24 hours, keep off broken skin, and choose FCF bergamot so summer sun does not mark your skin."""
+使用与保存：脉搏处喷2-3下勿揉搓，留香6-9小时，一小时后办公室友好。直立阴凉避光存放，远离明火。首次先在手肘内侧试涂24小时；即使FCF佛手柑，盛夏也建议喷在衣物下。避开破损皮肤，刺痒即停用。"""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
