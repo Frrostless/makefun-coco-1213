@@ -1,17 +1,17 @@
-# v5 revised
+# final revised
 import os
 
-ENTRY = """Coco Mademoiselle by the calendar: a staged home recipe from the public notes (Sicilian orange and bergamot; May rose, jasmine, lychee; patchouli, vetiver, vanilla, white musk). Original inspired-by formula — staging is what separates it from a one-day mix.
+ENTRY = """Coco Mademoiselle, home-blended: an 18% eau de parfum from the public notes (Sicilian orange and bergamot on top; May rose, jasmine and lychee in the heart; patchouli, vetiver, vanilla and white musk in the base). Original inspired-by recipe, not the commercial formula.
 
-Materials: bergamot FCF oil, sweet orange oil, rose absolute, jasmine absolute, lychee fragrance oil, light patchouli oil, vetiver oil, vanilla absolute, white musk oil, DPG, perfumer's alcohol, 30 ml amber bottle, 0.01 g scale, pipettes (perfumery shops / Amazon).
+Materials (perfumery suppliers / Amazon / Etsy): bergamot oil FCF (furanocoumarin-free, so it will not sunburn skin), sweet orange oil, rose absolute or a rose base, jasmine absolute or jasmine oil, lychee fragrance oil, patchouli oil (light), vetiver oil, vanilla absolute or vanillin, white musk oil (galaxolide or ambrettolide type), DPG, perfumer's alcohol (190-proof Everclear works), 30 ml amber spray bottle, 0.01 g scale, pipettes.
 
-Day 0, base: 1.4 g patchouli, 0.6 g vetiver, 0.9 g vanilla, 1.2 g white musk, 0.4 g DPG. Seal for 5 days; raw patchouli is all cellar until it marries the musk.
-Day 5, heart: add 1.0 g rose, 0.8 g jasmine, 0.7 g lychee. The lychee is the secret handshake — it makes the rose smell young instead of soapy. Rest 3 days.
-Day 8, top: add 1.8 g bergamot FCF and 1.2 g sweet orange. Citrus added on day 0 would be flat by bottling; added now it sparkles.
-Day 10, dilution: 5.4 g concentrate + 24.6 g perfumer's alcohol = 30 ml at 18%.
-Days 10-24, maceration: dark cupboard, shake every few days; chill and coffee-filter on day 24 if hazy. Concentrate totals 10 g.
+Concentrate, by weight (10 g): bergamot FCF 1.8 g (18%), sweet orange 1.2 g (12%), rose 1.0 g (10%), jasmine 0.8 g (8%), lychee oil 0.7 g (7%), patchouli 1.4 g (14%), vetiver 0.6 g (6%), vanilla 0.9 g (9%), white musk 1.2 g (12%), DPG 0.4 g (4%).
 
-Wear 2-3 sprays on pulse points, 6-9 hours. Store upright, cool, dark, away from flame. Patch-test 24 hours, avoid broken skin, FCF bergamot only for sun safety. Same cost as a rushed mix, a tier closer to the counter."""
+Order: (1) Base first — patchouli, vetiver, vanilla, white musk, DPG; rest 24 hours so the earthiness settles. (2) Heart — rose, jasmine, lychee. (3) Top last — bergamot and orange, added at the end so the citrus stays sparkling. (4) Dilute 5.4 g concentrate + 24.6 g alcohol = 30 g at 18%.
+
+Maceration: 2-3 weeks dark at room temperature, shake every few days; citrus rounds into the rose in week two. Chill 24 hours and coffee-filter if hazy.
+
+Wear/store: 2-3 sprays on pulse points, do not rub; 6-9 hours, office-safe after the first hour. Store upright, cool and dark, away from flame. Patch-test 24 hours first; even FCF bergamot deserves respect in strong sun, so apply under clothing on beach days. Avoid broken skin; stop if irritation appears."""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
