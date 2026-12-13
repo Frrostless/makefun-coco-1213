@@ -1,17 +1,15 @@
-# v3 revised
+# v4 revised
 import os
 
-ENTRY = """Coco Mademoiselle 家用复刻配方（原创致敬版，仅依据公开香调：西西里橙与佛手柑前调，五月玫瑰、茉莉、荔枝中调，广藿香、香根草、香草、白麝香后调；非商业配方复制）。
+ENTRY = """Coco Mademoiselle, the careful home recipe: public-note architecture (Sicilian orange, bergamot; May rose, jasmine, lychee; patchouli, vetiver, vanilla, white musk), proportioned for faithfulness and skin sense. Original inspired-by blend.
 
-材料（香精原料店/电商）：佛手柑精油FCF型（去呋喃香豆素，不易光敏）、甜橙精油、玫瑰净油或玫瑰香基、茉莉净油或茉莉香精油、荔枝香精油、广藿香精油（浅色）、香根草精油、香草净油或香兰素、白麝香油、二丙二醇DPG、香水酒精（或95度食用酒精）、30ml棕色喷瓶、0.01g电子秤、滴管。
+Buy: bergamot FCF oil (non-phototoxic grade — this is the one label to check twice), sweet orange oil, rose absolute, jasmine absolute, lychee fragrance oil, light patchouli oil, vetiver oil, vanilla absolute, white musk (ambrettolide reads cleanest), DPG, perfumer's alcohol, 30 ml amber bottle, 0.01 g scale. Perfumery suppliers or Amazon.
 
-香精原液配比（共10g）：佛手柑FCF 1.8g（18%）、甜橙1.2g（12%）、玫瑰1.0g（10%）、茉莉0.8g（8%）、荔枝油0.7g（7%）、广藿香1.4g（14%）、香根草0.6g（6%）、香草0.9g（9%）、白麝香1.2g（12%）、DPG 0.4g（4%）。
+Concentrate (10 g): bergamot FCF 1.6 g (16%), sweet orange 1.1 g (11%), rose 1.1 g (11%), jasmine 0.7 g (7%), lychee 0.6 g (6%), patchouli 1.3 g (13% — more turns it muddy), vetiver 0.5 g (5%), vanilla 0.8 g (8%), white musk 1.4 g (14%, the clean skin finish), DPG 0.9 g (9%).
 
-调配顺序：①先基调——广藿香、香根草、香草、白麝香、DPG，静置24小时让土气沉降；②再中调——玫瑰、茉莉、荔枝；③最后前调——佛手柑与甜橙，保住柑橘的闪亮感；④稀释：原液5.4g + 香水酒精24.6g = 30g，浓度18%淡香精。
+Method: base oils plus DPG first, rest 24 h; heart next; citrus last; dilute 5.4 g into 24.6 g alcohol for 18% in 30 ml. Macerate 3 weeks dark, shake twice weekly, cold-filter if needed.
 
-熟化：避光室温2-3周，每隔几天轻摇；第二周柑橘会与玫瑰融合变圆。冷藏24小时，浑浊则咖啡滤纸过滤。
-
-使用与保存：脉搏处喷2-3下勿揉搓，留香6-9小时，一小时后办公室友好。直立阴凉避光存放，远离明火。首次先在手肘内侧试涂24小时；即使FCF佛手柑，盛夏也建议喷在衣物下。避开破损皮肤，刺痒即停用。"""
+Safety plainly: flammable, keep from flame; patch-test 24 h; not on broken skin; citrus oils and strong sun do not mix — FCF grade plus applying under clothing keeps you safe; if patchouli reads too earthy on your skin, cut it to 1.0 g and give the 0.3 g to white musk. Store cool, dark, upright, use within 18 months. Two sprays, pulse points, no rubbing: sparkling citrus for an hour, rose-lychee heart, then the musky patchouli drydown people recognize across a room."""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
